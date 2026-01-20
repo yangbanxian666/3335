@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Steep | Premium Chinese Teas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Daily <span>Steep</span></div>
+            
+            <!-- Mobile Menu Button -->
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Premium Teas</a></li>
+                    <li><a href="#types">Tea Types</a></li>
+                    <li><a href="#ceremony">Tea Culture</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Icons Area -->
+            <div class="header-icons">
+                <!-- User/Login Icon (with dropdown) -->
+                <div class="user-dropdown">
+                    <div class="header-icon user-icon" id="user-icon">
+                        <i class="fas fa-user"></i>
+                        <div class="icon-label">Account</div>
+                    </div>
+                    <div class="dropdown-menu" id="user-dropdown-menu">
+                        <!-- Dropdown content will be dynamically generated -->
+                    </div>
+                </div>
+                
+                <!-- Shopping Cart Icon -->
+                <div class="header-icon cart-icon" id="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <div class="icon-label">Cart</div>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="home-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <h1>Discover the Art of Chinese Tea</h1>
+                <p>Experience centuries of tradition with our selection of authentic Chinese teas. Each leaf tells a story of meticulous cultivation and ancient brewing techniques passed down through generations.</p>
+                <div class="hero-btns">
+                    <a href="#products" class="btn">Explore Our Teas</a>
+                    <a href="#ceremony" class="btn btn-light">Learn Tea Culture</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Premium Tea Selection Area -->
+        <section id="products">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Premium Chinese Tea Selection</h2>
+                    <p>Finest teas selected from China's most renowned regions</p>
+                </div>
+                <div class="product-grid" id="products-grid">
+                    <!-- Products will be dynamically added via JavaScript -->
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        <p>Loading products...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tea Types Section -->
+        <section class="tea-types" id="types">
+            <div class="container">
+                <h2>Chinese Tea Classification</h2>
+                <div class="types-grid">
+                    <div class="type-card">
+                        <div class="type-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Green Tea</h3>
+                        <p>Unoxidized tea with fresh herbal flavors and high antioxidant content.</p>
+                    </div>
+                    <div class="type-card">
+                        <div class="type-icon">
+                            <i class="fas fa-mug-hot"></i>
+                        </div>
+                        <h3>Black Tea</h3>
+                        <p>Fully oxidized with robust flavor, perfect for morning refreshment.</p>
+                    </div>
+                    <div class="type-card">
+                        <div class="type-icon">
+                            <i class="fas fa-feather-alt"></i>
+                        </div>
+                        <h3>White Tea</h3>
+                        <p>Minimally processed young leaves with delicate, subtle sweetness.</p>
+                    </div>
+                    <div class="type-card">
+                        <div class="type-icon">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <h3>Oolong Tea</h3>
+                        <p>Partially oxidized, forming complex flavor layers from floral to roasted.</p>
+                    </div>
+                    <div class="type-card">
+                        <div class="type-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3>Pu-erh Tea</h3>
+                        <p>Fermented and aged tea with earthy complexity that improves with time.</p>
+                    </div>
+                    <div class="type-card">
+                        <div class="type-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>Yellow Tea</h3>
+                        <p>Rare tea with unique processing that creates a mellow, sweet flavor.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chinese Tea Ceremony Section -->
+        <section class="ceremony-section" id="ceremony">
+            <div class="container">
+                <h2>Chinese Tea Ceremony Culture</h2>
+                <div class="ceremony-content">
+                    <p>The Chinese tea ceremony, also known as Gongfu tea, is more than just drinking tea—it's a meditative practice celebrating mindfulness, respect, and the art of living.</p>
+                    <p>We offer complete tea sets and guidance to help you experience this ancient tradition at home. Each of our teas comes with brewing instructions to ensure you extract perfect flavor.</p>
+                    <a href="#products" class="btn">Shop Tea Sets</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="contact">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-about">
+                        <div class="footer-logo">Daily <span>Steep</span></div>
+                        <p>Since 2010, we've brought authentic Chinese tea culture to the world. We work directly with tea farmers from China's most prestigious regions, ensuring quality and sustainability.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#products">Premium Teas</a></li>
+                            <li><a href="#types">Tea Types</a></li>
+                            <li><a href="#ceremony">Tea Culture</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-newsletter">
+                        <h4>Tea Culture Newsletter</h4>
+                        <p>Subscribe for brewing tips, cultural insights, and exclusive offers.</p>
+                        <div class="newsletter-form">
+                            <input type="email" class="newsletter-input" placeholder="Enter your email">
+                            <button class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2023 Daily Steep. All rights reserved. | Premium Chinese Teas for Global Connoisseurs</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Login Page -->
+    <div id="login-page" class="auth-section" style="display: none;">
+        <div class="auth-container">
+            <div class="auth-header">
+                <h1>Welcome Back</h1>
+                <p>Log in to your Daily Steep account</p>
+            </div>
+            <div class="auth-body">
+                <div id="login-error" class="error-message" style="display: none;"></div>
+                <div id="login-success" class="success-message" style="display: none;"></div>
+                <form class="auth-form" id="login-form">
+                    <div class="form-group">
+                        <label for="login-email">Email Address</label>
+                        <input type="email" id="login-email" class="form-control" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" class="form-control" placeholder="Enter your password" required>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn" style="width: 100%;" id="login-btn">
+                            <span id="login-text">Log In</span>
+                            <span id="login-loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i> Logging in...
+                            </span>
+                        </button>
+                    </div>
+                </form>
+                <div class="auth-footer">
+                    <p>Don't have an account? <a href="#" id="go-to-register">Sign Up Now</a></p>
+                    <p><a href="#" id="back-to-home">Back to Home</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Registration Page -->
+    <div id="register-page" class="auth-section" style="display: none;">
+        <div class="auth-container">
+            <div class="auth-header">
+                <h1>Create Account</h1>
+                <p>Join the Daily Steep tea community</p>
+            </div>
+            <div class="auth-body">
+                <div id="register-error" class="error-message" style="display: none;"></div>
+                <div id="register-success" class="success-message" style="display: none;"></div>
+                <form class="auth-form" id="register-form">
+                    <div class="form-group">
+                        <label for="register-name">Full Name</label>
+                        <input type="text" id="register-name" class="form-control" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-email">Email Address</label>
+                        <input type="email" id="register-email" class="form-control" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-password">Password</label>
+                        <input type="password" id="register-password" class="form-control" placeholder="Set your password (min. 6 characters)" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-confirm-password">Confirm Password</label>
+                        <input type="password" id="register-confirm-password" class="form-control" placeholder="Re-enter your password" required>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn" style="width: 100%;" id="register-btn">
+                            <span id="register-text">Create Account</span>
+                            <span id="register-loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i> Creating account...
+                            </span>
+                        </button>
+                    </div>
+                </form>
+                <div class="auth-footer">
+                    <p>Already have an account? <a href="#" id="go-to-login">Log In Now</a></p>
+                    <p><a href="#" id="back-to-home-2">Back to Home</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h3>Your Shopping Cart</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically added via JavaScript -->
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Loading cart...</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <div class="cart-actions">
+                <button class="btn btn-danger btn-small" id="clear-cart">Clear Cart</button>
+                <button class="btn btn-small" id="checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logout Confirmation Modal -->
+    <div class="confirmation-modal" id="logout-confirmation-modal">
+        <div class="confirmation-box">
+            <div class="confirmation-header">
+                <div class="confirmation-icon">
+                    <i class="fas fa-sign-out-alt"></i>
+                </div>
+                <h3 class="confirmation-title">Confirm Logout?</h3>
+            </div>
+            <div class="confirmation-message" id="logout-confirmation-message">
+                Are you sure you want to log out of your Daily Steep account?
+            </div>
+            <div class="confirmation-actions">
+                <button class="btn btn-light" id="cancel-logout">Cancel</button>
+                <button class="btn btn-danger" id="confirm-logout">Confirm Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Confirmation Modal -->
+    <div class="confirmation-modal" id="checkout-confirmation-modal">
+        <div class="confirmation-box">
+            <div class="confirmation-header">
+                <div class="confirmation-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <h3 class="confirmation-title">Confirm Checkout</h3>
+            </div>
+            <div class="confirmation-message" id="checkout-confirmation-message">
+                Proceed with checkout? Please enter your shipping address:
+            </div>
+            <div class="form-group" style="margin-bottom: 20px;">
+                <input type="text" id="shipping-address" class="form-control" placeholder="Enter shipping address" style="width: 100%;">
+            </div>
+            <div class="confirmation-actions">
+                <button class="btn btn-light" id="cancel-checkout">Cancel</button>
+                <button class="btn" id="confirm-checkout">Confirm Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-message">Item added to cart!</span>
+    </div>
+
+    <script src="js/main.js" type="module"></script>
+</body>
+</html>
